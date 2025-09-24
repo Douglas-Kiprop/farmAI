@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306308033830",
+    "project_id": "fairm-e55f3",
+    "storage_bucket": "fairm-e55f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306308033830:android:abe314f01035e6fb8c65e7",
+        "android_client_info": {
+          "package_name": "com.example.fairm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs9kVMTEW79fylbuLY9Jcz6dHG2joMTYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
